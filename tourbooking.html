@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourbook</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <!-- Book This Tour Section -->
+<section id="book-tour" class="py-5">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold" style="color: green;">Book This Tour</h2>
+      <p class="text-muted" style="font-family: Arial, Helvetica, sans-serif;">
+        Secure your journey with our easy and reliable booking process. 
+        Fill in your details and let us handle the rest.
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+
+      <!-- Booking Info -->
+      <div class="col-lg-6 bg-warning">
+        <h4 class="fw-bold mb-3">Why Book With Us?</h4>
+
+        <p>
+          At <strong>Sanjay Tour & Travels</strong>, we believe travel should be seamless, 
+          memorable, and worry-free. Our booking process is designed to give you complete 
+          transparency, flexibility, and personalized support from start to finish.
+        </p>
+
+        <ul class="list-unstyled mt-3">
+          <li class="mb-2">✔ Instant booking confirmation</li>
+          <li class="mb-2">✔ Customized tour plans available</li>
+          <li class="mb-2">✔ Trusted hotels & verified transport</li>
+          <li class="mb-2">✔ 24/7 customer assistance</li>
+          <li class="mb-2">✔ No hidden charges</li>
+        </ul>
+
+        <p class="mt-3">
+          Whether you are planning a family vacation, honeymoon, group tour, or 
+          corporate trip, our expert team ensures every detail is perfectly managed.
+        </p>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="col-lg-6">
+        <div class="card shadow p-4">
+          <h4 class="fw-bold mb-3 text-center" style="color:red">Tour Booking Form</h4>
+
+          <form name="f3" onsubmit="return validation()">
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" name="fullname" id="username" class="form-control" placeholder="Enter your full name">
+              <small id="usermsg" class="text-danger"></small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="text"  name="email" id="email" class="form-control" placeholder="Enter your email">
+              <small id="usermsg" class="text-danger"></small>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" name="mobile" id="mobile" class="form-control" placeholder="Enter your phone number">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Select Tour Package</label>
+              <select class="form-select">
+                <option>Himalayan Adventure Tour</option>
+                <option>Goa Beach Holiday</option>
+                <option>Rajasthan Heritage Tour</option>
+                <option>Kerala Backwaters Escape</option>
+                <option>Dubai Luxury Tour</option>
+                <option>European Highlights Tour</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Travel Date</label>
+              <input type="date" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Number of Travelers</label>
+              <input type="number" class="form-control" min="1" value="1">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Special Requirements (Optional)</label>
+              <textarea class="form-control" rows="3" placeholder="Any special requests or queries"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-warning w-100 fw-bold">
+              Confirm Booking
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script src="./tourbook.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Travels</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- header start -->
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-5 col-sm-5 col-md-6 col-lg-6 col-xl-6">
+                    <img src="./images/OIP.jfif" class="img-fluid mx-auto" height="70" width="150">
+                </div> 
+                <div class="col-7 col-sm-7 col-md-6 col-lg-6 col-xl-6">
+                    <form class="d-flex align-items-center mt-4 gap-2">
+                        <input class="form-control px-4 py-2" type="text" placeholder="search.....">
+                        <button class="btn btn-warning px-5 py-2 rounded-start" type="submit">Submit</button>
+                    </form>
+                </div>  
+            </div>
+        </div>
+    </header>
+    <!-- header close -->
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-md bg-primary sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item" style="border-bottom: 3px solid orange; font-size: 17px;"><a class="nav-link active" aria-current="page" href="index.html" style="width: 100px; text-align: center;">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destination.html" style="width:170px;text-align: center;">DESTINATIONS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html"style="width:130px; text-align:center;">PACKAGES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" style="width: 120px; text-align: center;">GALLERY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" style="width: 120px; text-align: center;">CONTACT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" style="width: 130px; text-align: center;">ABOUT US</a></li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+     <!-- section start -->
+    <section>
+        <div class="container-fluid px-0">
+            <div id="demo" class="carousel slide" data-bs-ride="carousel">        
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"aria-current="true" aria-label="slide 1"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="1" aria-label="slide 2"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="2" aria-label="slide 3"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="3" aria-label="slide 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="2000">
+                        <a href="#"><img src="./images/carousel1.jpg" alt="best tour"class="d-block w-100"></a>
+                        <div class="carousel-caption">
+                            <h1><a href="#" style="color:maroon; font-style: italic;">@ Explore the World with<span style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">Sanjay T&T</span></a></h1>
+                        </div>
+                    </div>
+                     <div class="carousel-item" data-bs-interval="2000">
+                        <a href="#"><img src="./images/carousel2.jpeg" alt="best tour"class="d-block w-100"></a>
+                        <div class="carousel-caption">
+                            <h1><a href="#" style="color:white; font-style: italic;">@ Enjoy in maldives with<span style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">@Your partner</span></a></h1>
+                        </div>
+                    </div>
+                     <div class="carousel-item" data-bs-interval="2000">
+                        <a href="#"><img src="./images/carousel3.jpg" alt="best tour"class="d-block w-100"></a>
+                        <div class="carousel-caption">
+                            <h1><a href="#" style="color:orange; font-style: italic;">@ Explore the best night life <span>@Hongkong@</span></a></h1>
+                        </div>
+                    </div>
+                     <div class="carousel-item" data-bs-interval="2000">
+                        <a href="#"><img src="./images/grindelwald_landscape_switzerland.jpg" alt="best tour"class="d-block w-100"></a>
+                        <div class="carousel-caption">
+                            <h1><a href="#" style="color:skyblue; font-style: italic;">Spend time with best views<span>@Switzerland</span></a></h1>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">next</span>
+                </button>
+            </div><br>
+
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <h1 style="text-align: center;font-size: 60px;font-family: 'Times New Roman', Times, serif;color:red;">@ABOUT@</h1>
+                    </div><br>
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <p style="text-align: justify; font-size: 20px;color: black;">
+                            Sanjay T&amp;T is a professional tour and travel service dedicated to creating
+                            unforgettable travel experiences. We offer customized holiday packages, honeymoon
+                            tours, group travel, and adventure trips across India and abroad. Our expert planning
+                            ensures a perfect balance of comfort, affordability, and excitement.
+                        </p>
+
+                        <p style="text-align: justify; font-size: 20px; color: black;">
+                            Customer satisfaction is our top priority. We focus on quality service, transparent
+                            pricing, and 24/7 travel assistance. Whether you are planning a family vacation, a
+                            romantic getaway, or an adventure tour, Sanjay T&amp;T is your reliable travel partner.
+                        </p>
+                        <p style="text-align: center; font-size: 20px;color:black;">
+                            Sanjay T&amp;T is a tour and travel company offering affordable and well-planned travel
+                            packages. We aim to provide safe, comfortable, and memorable journeys for every
+                            traveler.
+                        </p>
+                    </div>
+                </div>
+            </div><br><hr>
+
+            <div class="container ">
+                <div class="row ">
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/popular destinatio.png" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Explore popular destinations</h4></a>
+                    </div>
+                     <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/123641-bali-honeymoon-couples.jpeg" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Best Holiday packages for couples</h4></a>
+                    </div>
+                     <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/adbventure-places.jpg" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Adventure & Fun Trips</h4></a>
+                    </div>
+                </div><br><br>
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/New-Year-Travel-Destinations-1500x1080-1-jpg.webp" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Enjoy new year in beaches</h4></a>
+                    </div>
+                     <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/kashmir.jpg" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Enjoy in kashmir's lake</h4></a>
+                    </div>
+                     <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <a href="#" style="text-decoration: none;"><img id="zoom" src="images/new-year-thailand-19112018.webp" class="img-thumbnail img-fluid mx-auto d-block">
+                        <h4 id="link" style="text-align: center; color: red;font-family: 'Times New Roman', Times, serif;">Light up your new year's experience with river cruise</h4></a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <h4 style="text-align: justify;font-family: Arial, Helvetica, sans-serif; font-weight: bolder;">“The greatest journey on Earth is travel. It broadens your mind, 
+                        enriches your soul, and reminds you that the world is far more beautiful than you ever imagined</h4>
+                        <h5 style="font-size: 35px;text-align: right; font-family:Verdana, Geneva, Tahoma, sans-serif">-SANJAY T&amp;T-</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <footer class="bg-dark text-light py-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center" style="font-family: Georgia, 'Times New Roman', Times, serif; align-items: center;">
+                    <h6>© 2015 Sanjay T&amp;T .@All Rights Reserved.</h6>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

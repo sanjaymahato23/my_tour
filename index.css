@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.nav-item a{
+    color:green;
+}
+.carousel-inner{
+    height: 600px;
+}
+.carousel-item, .carousel-item img{
+    width: 100% !important;
+    height: 100% !important;
+}
+#zoom:hover{
+    -webkit-transform: scaleX(-1);
+  	transform: scaleX(-1);
+}	
+#link:hover{
+ 			font-size: 25px;
+}
+#zoom {
+    width: 100%;
+    height: 250px;        /* SAME HEIGHT */
+    object-fit: cover;   /* CROPS image nicely */
+}
+
+    

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <style>
+        body{
+            margin: 0;
+        }
+        .nav-item a{
+            color: yellow;
+        }
+        .cont .row img{
+            height: 100%!important;
+            width: 100%!important;
+        }
+        .cont2 .row img{
+            height: 600px !important;
+            width: 530px!important;
+        }
+        #plan:hover{
+			text-decoration: underline;
+			color:red; 
+		}
+
+		#zoom:hover{
+ 			-webkit-transform: scaleX(-1);
+  			transform: scaleX(-1);
+ 		}
+        
+    </style>
+    
+	<script>
+		$(document).ready(function(){
+  		$('[data-bs-toggle="popover"]').popover();      
+		});
+	</script>
+</head>
+<body>
+    <!-- header start -->
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-5 col-sm-5 col-md-6 col-lg-6 col-xl-6">
+                    <img src="./images/OIP.jfif" class="img-fluid mx-auto" height="70" width="150">
+                </div> 
+                <div class="col-7 col-sm-7 col-md-6 col-lg-6 col-xl-6">
+                    <form class="d-flex align-items-center mt-4 gap-2">
+                        <input class="form-control px-4 py-2" type="text" placeholder="search.....">
+                        <button class="btn btn-warning px-5 py-2 rounded-start" type="submit">Submit</button>
+                    </form>
+                </div>  
+            </div>
+        </div>
+    </header>
+
+     <!-- header close -->
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-md bg-dark sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" style="width: 100px; text-align: center;">HOME</a></li>
+                    <li class="nav-item" style="border-bottom:3px solid orange;font-size: 17px;"><a class="nav-link active" aria-current="page" href="destination.html" style="width: 170px;text-align: center;">DESTINATIONS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html"style="width:130px; text-align:center;">PACKAGES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" style="width: 120px; text-align: center;">GALLERY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" style="width: 120px; text-align: center;">CONTACT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" style="width: 130px; text-align: center;">ABOUT US</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+     <!-- main section start -->
+    <section>
+        <div class="container-fluid px-0">
+            <div class="cont">
+                <div class="row g-0">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <img src="./images/new-year-dubai-19112018.webp" class="img-thumbnail img-fluid mx-auto d-block"><br>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <p style="font-size: 23px; line-height: 28px; text-align: center;"><b></b> <b><i style="font-family:'Times New Roman', Times, serif;">“Travel is the only thing you buy that makes you richer.”</i></b> – Anonymous  <br></p>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 container">
+                        <p style="font-size: 20px; line-height: 28px; text-align: justify;">
+                        <b>-</b> Clearly choose your destination based on your interests, budget, and travel goals. Whether it’s beaches, mountains, or cultural cities, the right destination makes your journey memorable.<br><br>
+                        
+                        <b>-</b> Many travelers select destinations based on trends or suggestions, but the best trips happen when the destination matches your personal travel style. Even short trips can provide relaxation, adventure, and unforgettable experiences.
+                        </p><br>
+                    </div>
+                </div>
+            </div>
+        </div><br>
+
+
+
+
+        <div class="container">
+            <div class="cont2" id="DestinationSection1">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <h1 class="text-center">- Choose a Destination That Matches Your Travel Style -</h1>
+                    </div>
+                </div><br>
+
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6">
+                        <div class="DestinationPlan" style="border: 3px solid orangered; border-radius: 20px;padding:15px 5px 5px 5px;">
+                            <a href="IndianTourPackages.html" target="_blank" class="text-decoration-none"><h3 id="plan" style="text-align: center; color: black;"> Incredible India Tour Packages.</h3></a>
+                            <a href="IndianTourPackages.html" target="_blank"><img id="zoom" src="images/inc.png" class="img-thumbnail img-fluid mx-auto d-block" style="border-radius: 20px;"></a>
+                        
+                            <p style="text-align: justify; font-size: 18px; padding: 10px 30px 10px 30px;"><i>Planning a trip across India? From the serene Himalayas to vibrant beaches
+                                and rich cultural heritage cities,Sanjay T&T offers unforgettable travel
+                                experiences for every traveler.<a style="font-size: 19px;" href="IndianTourPackages.html" target="">
+                                <b><u>Read More >></u></b></a></i>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6">
+                        <div class="DestinationPlan" style="border: 3px solid orangered; border-radius: 20px;padding:15px 5px 5px 5px;">
+                            <a href="packages.html" class="text-decoration-none"><h3 id="plan" style="text-align: center; color: black;"> 7 Days Perfect Travel Itinerary.</h3></a>
+                            <a href="packages.html"><img id="zoom" src="images/7 daysTour.png" class="img-thumbnail img-fluid mx-auto d-bloc" style="border-radius: 20px;"></a>
+                            <p style="text-align: justify; font-size: 18px; padding: 10px 30px 10px 30px;"><i>  A well-planned 7-day tour is ideal for exploring a destination comfortably.
+                                Enjoy sightseeing, local food, cultural experiences, and relaxation without
+                                rushing your journey..<a style="font-size: 19px;" href="packages.html">
+                                <b><u>Read More >></u></b></a></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><br><br>
+
+        <div class="container">
+            <div class="DestinationSection2">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                        <h1 style="text-align: center;">-List of Top Travel Picks-</h1>
+                    </div>
+                </div><br>
+
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <div style="border:3px solid greenyellow; border-radius: 20px; " class="bg-light" >
+                            <h3 style="text-align:center; border-bottom: 3px solid greenyellow; border-radius: 20px; padding-top:10px; padding-bottom: 10px;">Top 10 Destintions</h3>
+                            <ol style="padding-left: 100px; font-size: 19px;">
+                                <li>Goa</li>
+                                <li>Manali</li>
+                                <li>Jaipur</li>
+                                <li>Kerala</li>
+                                <li>Leh-Ladakh</li>
+                                <li>Agra</li>
+                                <li>Udaipur</li>
+                                <li>Darjeeling</li>
+                                <li>Rishikesh</li>
+                                <li>Andaman</li>
+                            </ol>
+                        </div>
+                    </div>
+
+
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <div style="border:3px solid greenyellow; border-radius: 20px; " class="bg-light" >
+                            <h3 style="text-align:center; border-bottom: 3px solid greenyellow; border-radius: 20px; padding-top:10px; padding-bottom: 10px;">Top Adventure Activities</h3>
+                            <ol style="padding-left: 100px; font-size: 19px;">
+                                <li>Trekking</li>
+                                <li>River Rafting</li>
+                                <li>Paragliding</li>
+                                <li>Scuba Diving</li>
+                                <li>Camping</li>
+                                <li>Skiing</li>
+                                <li>Safari</li>
+                                <li>Zip-lining</li>
+                                <li>Snorkeling</li>
+                                <li>Hot Air Balloon</li>
+                            </ol>
+                        </div>
+                    </div>
+
+
+
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4">
+                        <div style="border:3px solid greenyellow; border-radius: 20px; " class="bg-light" >
+                            <h3 style="text-align:center; border-bottom: 3px solid greenyellow; border-radius: 20px; padding-top:10px; padding-bottom: 10px;">Best Travel Seasons</h3>
+                            <ol style="padding-left: 100px; font-size: 19px;">
+                                <li>Summer Escapes</li>
+                                <li>Winter Holidays</li>
+                                <li>Monsoon Trips</li>
+                                <li>Festive Tours</li>
+                                <li>Honeymoon Season</li>
+                                <li>Family Vacations</li>
+                                <li>Adventure Season</li>
+                                <li>Wildlife Tours</li>
+                                <li>Beach Season</li>
+                                <li>Hill Station Trips</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><br>
+    <!-- main section end -->
+     <!-- footer start -->
+    <footer class="bg-dark text-light py-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center" style="font-family: Georgia, 'Times New Roman', Times, serif; align-items: center;">
+                    <h6>© 2015 Sanjay T&amp;T .@All Rights Reserved.</6>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour & Travel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    .nav-item a{
+        color:aqua;
+    }
+    /*  */
+    .card img{
+        height: 220px;
+        object-fit: cover;
+    }
+    .card:hover{
+        transform: scale(1.05);
+        transition: 0.3s;
+    }
+
+</style>
+</head>
+
+<body>
+    <!-- header start -->
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-5 col-sm-5 col-md-6 col-lg-6 col-xl-6">
+                    <img src="./images/OIP.jfif" class="img-fluid mx-auto" height="70" width="150">
+                </div> 
+                <div class="col-7 col-sm-7 col-md-6 col-lg-6 col-xl-6">
+                    <form class="d-flex align-items-center mt-4 gap-2">
+                        <input class="form-control px-4 py-2" type="text" placeholder="search.....">
+                        <button class="btn btn-success px-5 py-2 rounded-start" type="submit">Submit</button>
+                    </form>
+                </div>  
+            </div>
+        </div>
+    </header>
+    <!-- header close -->
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-md bg-dark sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" style="width: 100px; text-align: center;">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destination.html" style="width: 170px;text-align: center;">DESTINATIONS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html"style="width:130px; text-align:center;">PACKAGES</a></li>
+                    <li class="nav-item" style="border-bottom:3px solid white;font-size:17px;"><a class="nav-link active" aria-current="page" href="gallery.html"style="width:120px; text-align: center;">GALLERY</a></li>
+                   
+                    <li class="nav-item"><a class="nav-link" href="contact.html" style="width: 120px; text-align: center;">CONTACT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" style="width: 130px; text-align: center;">ABOUT US</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+<!-- Gallery Section Start -->
+<section class="container my-5">
+
+    <!-- Heading -->
+    <div class="row mb-4">
+        <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 text-center">
+            <h1 style="font-family:'Times New Roman', Times, serif;">
+                – Travel Gallery –
+            </h1>
+            <p style="font-size:20px;color: darkolivegreen;">
+                – Explore beautiful destinations and unforgettable moments with family – 
+            </p>
+        </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="row g-4">
+
+        <!-- Image 1 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                 <img src="./images/Lonavala.jpg" class="card-img-top" alt="Mountain Tour">
+                <div class="card-body text-center">
+                    <h6>Hill Stations</h6>
+                    <h4>Lonavala</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/beach.avif" class="card-img-top" alt="Beach Tour">
+                <div class="card-body text-center">
+                    <h6>Beach Holidays</h6>
+                    <h4>Bali</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/tajmahal.avif" class="card-img-top" alt="Heritage Tour">
+                <div class="card-body text-center">
+                    <h6>Heritage Places</h6>
+                    <h4>Agra</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/city-tour.jpg" class="card-img-top" alt="City Tour">
+                <div class="card-body text-center">
+                    <h6>City Tours</h6>
+                    <h4>Dubai</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/adventure.avif" class="card-img-top" alt="Adventure Tour">
+                <div class="card-body text-center">
+                    <h6>Adventure Trips</h6>
+                    <h4>Manali</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/wildlife.jpg" class="card-img-top" alt="Wildlife Tour">
+                <div class="card-body text-center">
+                    <h6>Wildlife Safari</h6>
+                    <h4>assam</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 7 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/Andaman-Nicobar-Honeymoon.jpeg" class="card-img-top" alt="Honeymoon Tour">
+                <div class="card-body text-center">
+                    <h6>Honeymoon Tours</h6>
+                    <h4>Andaman-Nicobar</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 8 -->
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+            <div class="card shadow h-100">
+                <img src="./images/Swimming-in-the-Dolphin.webp" class="card-img-top" alt="Family Tour">
+                <div class="card-body text-center">
+                    <h6>Family Vacations</h6>
+                    <h4>Usa</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+<!-- video section -->
+
+<div class="container my-5">
+    <div class="row mb-4 text-center">
+        <h1>– Travel Videos –</h1>
+        <p style="font-size:18px;color:red;">
+            Experience destinations through motion & stories
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4">
+            <div class="card shadow">
+                <video controls class="w-100" style="height:100%;" loading="lazy">
+                    <!--loading:-lazy, “Load this image or iframe only when it is about to appear on the screen.” -->
+                    <source src="./images/5486928-hd_1920_1080_30fps.mp4" type="video/mp4">
+                </video>
+                <div class="card-body text-center">
+                    <h4 style="color: black;font-family: 'Times New Roman', Times, serif;">Beach Adventure</h4>
+                    <h6>Experience the perfect blend of relaxation and excitement with our Beach Adventure Tours. From golden sands and crystal-clear waters to thrilling water sports, beach destinations offer </h6>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4">
+            <div class="card shadow">
+                <video controls class="w-100" style="height:100%;">
+                    <source src="./images/0_Mountains_Landscape_3840x2160.mp4" type="video/mp4">
+                </video>
+                <div class="card-body text-center">
+                    <h4 style="color: black;font-family: 'Times New Roman', Times, serif;">Mountain Journey</h4>
+                    <h6>Embark on a refreshing Mountain Journey and escape into the beauty of nature. Surrounded by majestic peaks, lush valleys, and cool mountain air, this journey offers peace, adventure, and unforgettable views</h6>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4">
+            <div class="card shadow">
+                <video controls class="w-100" style="height:100%;" >
+                    <source src="./images/3552510-hd_1920_1080_30fps.mp4" type="video/mp4">
+                </video>
+                <div class="card-body text-center">
+                    <h4 style="color: black;font-family: 'Times New Roman', Times, serif;">Experience Diffent Cities</h4>
+                    <h6>Experience the energy and excitement of City Life, where culture, history, and modern living come together. From iconic landmarks and bustling streets to vibrant nightlife and world-class shopping,</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+ <!-- video section -->
+
+  <!-- audio section -->
+<div class="container my-5">
+    <div class="row mb-4 text-center">
+        <h1>– Travel Sounds –</h1>
+        <p style="font-size:18px;color:darkgreen;">
+            Feel the journey through sound
+        </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+        <div class="col-md-6">
+            <div class="card p-4 shadow text-center">
+                <h5>Animal Waves</h5>
+                <audio controls class="w-100">
+                    <source src="./images/lion-snarl-growl-354324.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card p-4 shadow text-center">
+                <h5>Forest Birds</h5>
+                <audio controls class="w-100">
+                    <source src="./images/bird-333090.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </div>
+</div>
+
+   <!-- audio section -->
+
+    <!--  travel experience -->
+
+<div class="container my-5">
+    <div class="row text-center mb-4">
+        <h1>– Why Travel With Us –</h1>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                <h4>🌍 50+ Destinations</h4>
+                <p>Explore domestic & international locations with expert planning.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                <h4>🛫 Trusted Guides</h4>
+                <p>Experienced travel professionals ensuring safety & comfort.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                <h4>🏨 Premium Hotels</h4>
+                <p>Comfortable stays with top-rated amenities.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!--  travel experience -->
+ 
+<!-- travel stories/block -->
+
+<div class="container my-5">
+    <div class="row text-center mb-4">
+        <h1>– Travel Stories –</h1>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card p-4 shadow">
+                <h4>Manali Adventure</h4>
+                <p>
+                    Our Manali trip was filled with snow adventures, scenic views,
+                    and unforgettable memories with family.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card p-4 shadow">
+                <h4>Bali Honeymoon</h4>
+                <p>
+                    A romantic escape with beaches, sunsets, and luxury resorts.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+ <!-- travel stories/block -->
+<!--  -->
+
+<section class="container my-5">
+    <div class="row text-center mb-4">
+        <h1>– Customer Reviews –</h1>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                ⭐⭐⭐⭐⭐
+                <p>"Amazing service and unforgettable experience!"</p>
+                <h6>– Rahul, India</h6>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                ⭐⭐⭐⭐☆
+                <p>"Very well organized tours and friendly staff."</p>
+                <h6>– Priya, Mumbai</h6>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4 shadow text-center">
+                ⭐⭐⭐⭐⭐
+                <p>"Best travel agency I’ve ever booked with."</p>
+                <h6>– Alex, USA</h6>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!--  -->
+
+
+
+</section>
+<!-- Gallery Section End -->
+  <!-- footer start -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center" style="font-family: Georgia, 'Times New Roman', Times, serif; align-items: center;">
+                    <p>© 2015 Sanjay T&amp;T .@All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+
+
+</body>
+</html>
